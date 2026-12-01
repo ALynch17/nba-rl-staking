@@ -1,0 +1,14 @@
+# Data and heavy outputs 
+data/
+results/**/runs/
+results/**/*.pt
+
+# Python / Jupyter caches 
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+
+# Secrets 
+.env
