@@ -9,7 +9,7 @@ name = "staking"
 version = "0.1.0"
 description = "Learned Kelly-multiplier staking for season-long NBA moneyline bankrolls (simulated funds only)"
 requires-python = ">=3.10"
-dependencies = ["numpy", "pandas", "matplotlib", "torch"]
+dependencies = ["numpy", "pandas", "matplotlib", "torch", "tzdata"]
 
 # Extra tools for development: install with pip install -e ".[dev]"
 [project.optional-dependencies]
