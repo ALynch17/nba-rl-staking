@@ -53,7 +53,7 @@ HEADLINE_SEEDS = tuple(range(10)) # more seeds for the two head-to-head comparis
 BETAS = (0.0, 0.5, 1.0, 2.0, 4.0) # drawdown penalty in the reward
 NOISE_BETAS = (0.5, 2.0) # betas used in noise sweep
 SIGMAS = (0.0, 0.1, 0.2, 0.4) # forecast noise on the logit scale
-SYNTH_TAU = 0.30 # how far true probabilities stray from the market
+SYNTH_TAU = 0.15 # how far true probabilities stray from the market
 SYNTH_EVAL_DRAWS = 20 # simulated outcome draws per synthetic evaluation
 OBS_SETS = ("full", "per_game") # state ablation
 
