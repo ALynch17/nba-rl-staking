@@ -1,0 +1,10 @@
+season,role,games,home_win_rate,mean_overround,bookmakers
+2017-18,train,1229,0.579,0.042,SBR archive (bookmaker unspecified)
+2018-19,train,1230,0.593,0.0421,SBR archive (bookmaker unspecified)
+2019-20,train,1059,0.551,0.0416,SBR archive (bookmaker unspecified)
+2020-21,train,1080,0.544,0.0358,SBR archive (bookmaker unspecified)
+2021-22,train,1230,0.544,0.0359,SBR archive (bookmaker unspecified)
+2022-23,excluded,664,0.601,0.0355,SBR archive (bookmaker unspecified)
+2023-24,select,1230,0.543,0.0427,"DraftKings, ESPN BET"
+2024-25,eval,1230,0.544,0.044,ESPN BET
+2025-26,final,1229,0.554,0.0427,"DraftKings, ESPN BET"
