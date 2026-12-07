@@ -45,7 +45,7 @@ DRAWDOWN_KELLY_BASE = 0.5 # drawdown-Kelly: starting at half-Kelly
 DRAWDOWN_KELLY_ZERO_AT = 0.30 # shrink linearly to 0 at a 30% drawdown
 
 # Training
-EPOCHS = 10 # passes over the training seasons
+EPOCHS = 30 # passes over the training seasons
 SEEDS = tuple(range(5)) # default seeds per setting
 HEADLINE_SEEDS = tuple(range(10)) # more seeds for the two head-to-head comparisons
 

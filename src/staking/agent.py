@@ -43,7 +43,7 @@ class ReplayBuffer:
 class DoubleDQN:
     def __init__(self, observation_size, n_actions, seed=0, hidden=64, learning_rate=3e-4,
                  batch_size=64, buffer_size=50_000, warmup=256, target_interval=250,
-                 gamma=1.0, grad_clip=10.0):
+                 gamma=0.99, grad_clip=10.0, reward_scale=100.0):
         # reproducibility: same seed -> same initial weights and same random choices
         torch.manual_seed(seed)
         self.rng = np.random.default_rng(seed)
@@ -61,7 +61,7 @@ class DoubleDQN:
         self.buffer = ReplayBuffer(buffer_size, observation_size, n_actions)
         self.n_actions, self.batch_size = n_actions, batch_size
         self.warmup = max(warmup, batch_size)
-        self.target_interval, self.gamma, self.grad_clip = target_interval, gamma, grad_clip
+        self.target_interval, self.gamma, self.grad_clip, self.reward_scale = target_interval, gamma, grad_clip, reward_scale
         self.updates, self.last_loss = 0, None
 
     # Acting
@@ -81,7 +81,7 @@ class DoubleDQN:
     # Learning
     # Defining function to store the transition, then do one gradient step on a random batch
     def learn(self, obs, action, reward, next_obs, done, next_mask):
-        self.buffer.add(obs, action, reward, next_obs, done, next_mask)
+        self.buffer.add(obs, action, reward * self.reward_scale, next_obs, done, next_mask)
         if len(self.buffer) < self.warmup:
             return
         s, a, r, s2, d, m2 = self.buffer.sample(self.rng, self.batch_size)
@@ -103,7 +103,7 @@ class DoubleDQN:
         nn.utils.clip_grad_norm_(self.online.parameters(), self.grad_clip)
         self.optimizer.step()
         self.updates += 1
-        self.last_loss = float(loss)
+        self.last_loss = loss.item()
 
         # copy online -> target every target_interval updates
         if self.updates % self.target_interval == 0:

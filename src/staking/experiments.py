@@ -14,7 +14,7 @@ from .context import load_context
 from .data import by_season, load_games
 from .env import StakingEnv
 
-RUNS_DIR = config.RESULTS_DIR / "runs" # every training run lives here
+RUNS_DIR = config.RESULTS_DIR / "runs" / "v2" # every training run lives here
 SYNTH_SELECT_DRAWS = 3 # simulated selection-season draws averaged to pick the best epoch
 EASTERN = ZoneInfo("America/New_York")
 _DATA_CACHE = {} # each worker process loads the real data once
