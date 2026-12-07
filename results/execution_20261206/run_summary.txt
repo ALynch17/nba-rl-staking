@@ -1,0 +1,35 @@
+Notebook 03 execution completed December 6, 2026
+
+Data rebuilt by Notebook 01: 10,181 games and matching context rows.
+Tests: 14 passed after rebuilding data.
+Quick pass: 34 unique runs, 2 epochs, approximately 70 seconds total.
+Full pass: 95 unique runs, 10 epochs, approximately 14 minutes 39 seconds total.
+Workers: 1, following an initial macOS fork crash with 2 workers.
+Headline settings unchanged: beta=1.0, ablation sigma=0.2, synthetic beta=0.5.
+Full outputs: results/03_experiments. Models: results/runs.
+Notebook 04 completed with QUICK=False and RUN_FINAL_TEST=False.
+All 20 real-data headline agents found; 10 figure files collected into report/figures.
+No 2025-26 final test run. No commit, push or external message sent.
+
+Main observations
+Real-data headline full-state agent median final bankroll: $408.42 from $1,000;
+median maximum drawdown: 71.2%; all ten headline seeds lost to tuned Kelly (skip).
+The 500-resample bootstrap agent-group minus tuned-Kelly log-growth median was
+-0.7747, with a 95% resampling interval of [-1.4266, +0.1256].
+Synthetic sigma=0.1, beta=2 had positive median log-growth advantage +0.1801
+against selection-tuned Kelly (which selected skip), with a seed bootstrap
+interval [0.1252, 0.3932]. This is a conditional simulated result, not real profit.
+At sigma=0.2 and 0.4 the agent lost to tuned Kelly for both beta settings.
+Full-minus-per-game paired log-growth median was +0.3640 on real data
+(interval [-0.3837, 1.0020]) and -0.0920 on synthetic data
+(interval [-0.1673, 0.1722]); neither interval excludes zero.
+Guide expectations were hypotheses, not acceptance criteria or imposed outcomes.
+
+Verification scope
+All 95 selected checkpoints independently replayed: all 40 real checkpoints on
+the evaluation season, and the first saved evaluation draw for each of the 55
+synthetic checkpoints. Synthetic mean metrics checked across all 20 saved draws.
+Reward identities, recorded decisions, settled trade profits, cap compliance,
+selection-epoch maxima, table counts and unchanged Python source hashes passed.
+Details are in verification.json. No optimizer/replay snapshots were added.
+Figures visually inspected; all scientific settings and source files unchanged.

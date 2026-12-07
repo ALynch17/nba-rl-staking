@@ -1,0 +1,590 @@
+{
+  "all_checks_passed": true,
+  "full_unique_runs": 95,
+  "quick_unique_runs": 34,
+  "checkpoint_replays": 95,
+  "synthetic_replay_scope": "First of 20 saved evaluation draws per synthetic checkpoint; aggregate metrics checked across all 20 recorded draws.",
+  "expected_table_rows": {
+    "exp1_runs": 30,
+    "exp1_summary": 5,
+    "exp2_runs": 40,
+    "exp2_summary": 8,
+    "exp3_runs": 40,
+    "exp3_summary": 2,
+    "bootstrap_samples": 6500
+  },
+  "final_test_evaluated": false,
+  "sources_unchanged": true,
+  "checks": [
+    {
+      "run": "real_b0_full_seed0",
+      "setting": "real",
+      "replayed": true,
+      "bets": 452
+    },
+    {
+      "run": "real_b0_full_seed1",
+      "setting": "real",
+      "replayed": true,
+      "bets": 319
+    },
+    {
+      "run": "real_b0_full_seed2",
+      "setting": "real",
+      "replayed": true,
+      "bets": 393
+    },
+    {
+      "run": "real_b0_full_seed3",
+      "setting": "real",
+      "replayed": true,
+      "bets": 435
+    },
+    {
+      "run": "real_b0_full_seed4",
+      "setting": "real",
+      "replayed": true,
+      "bets": 457
+    },
+    {
+      "run": "real_b0.5_full_seed0",
+      "setting": "real",
+      "replayed": true,
+      "bets": 517
+    },
+    {
+      "run": "real_b0.5_full_seed1",
+      "setting": "real",
+      "replayed": true,
+      "bets": 300
+    },
+    {
+      "run": "real_b0.5_full_seed2",
+      "setting": "real",
+      "replayed": true,
+      "bets": 481
+    },
+    {
+      "run": "real_b0.5_full_seed3",
+      "setting": "real",
+      "replayed": true,
+      "bets": 344
+    },
+    {
+      "run": "real_b0.5_full_seed4",
+      "setting": "real",
+      "replayed": true,
+      "bets": 388
+    },
+    {
+      "run": "real_b1_full_seed0",
+      "setting": "real",
+      "replayed": true,
+      "bets": 336
+    },
+    {
+      "run": "real_b1_full_seed1",
+      "setting": "real",
+      "replayed": true,
+      "bets": 339
+    },
+    {
+      "run": "real_b1_full_seed2",
+      "setting": "real",
+      "replayed": true,
+      "bets": 308
+    },
+    {
+      "run": "real_b1_full_seed3",
+      "setting": "real",
+      "replayed": true,
+      "bets": 463
+    },
+    {
+      "run": "real_b1_full_seed4",
+      "setting": "real",
+      "replayed": true,
+      "bets": 358
+    },
+    {
+      "run": "real_b2_full_seed0",
+      "setting": "real",
+      "replayed": true,
+      "bets": 412
+    },
+    {
+      "run": "real_b2_full_seed1",
+      "setting": "real",
+      "replayed": true,
+      "bets": 208
+    },
+    {
+      "run": "real_b2_full_seed2",
+      "setting": "real",
+      "replayed": true,
+      "bets": 321
+    },
+    {
+      "run": "real_b2_full_seed3",
+      "setting": "real",
+      "replayed": true,
+      "bets": 415
+    },
+    {
+      "run": "real_b2_full_seed4",
+      "setting": "real",
+      "replayed": true,
+      "bets": 451
+    },
+    {
+      "run": "real_b4_full_seed0",
+      "setting": "real",
+      "replayed": true,
+      "bets": 390
+    },
+    {
+      "run": "real_b4_full_seed1",
+      "setting": "real",
+      "replayed": true,
+      "bets": 465
+    },
+    {
+      "run": "real_b4_full_seed2",
+      "setting": "real",
+      "replayed": true,
+      "bets": 384
+    },
+    {
+      "run": "real_b4_full_seed3",
+      "setting": "real",
+      "replayed": true,
+      "bets": 325
+    },
+    {
+      "run": "real_b4_full_seed4",
+      "setting": "real",
+      "replayed": true,
+      "bets": 344
+    },
+    {
+      "run": "real_b1_full_seed5",
+      "setting": "real",
+      "replayed": true,
+      "bets": 329
+    },
+    {
+      "run": "real_b1_full_seed6",
+      "setting": "real",
+      "replayed": true,
+      "bets": 394
+    },
+    {
+      "run": "real_b1_full_seed7",
+      "setting": "real",
+      "replayed": true,
+      "bets": 395
+    },
+    {
+      "run": "real_b1_full_seed8",
+      "setting": "real",
+      "replayed": true,
+      "bets": 361
+    },
+    {
+      "run": "real_b1_full_seed9",
+      "setting": "real",
+      "replayed": true,
+      "bets": 229
+    },
+    {
+      "run": "synthetic_s0_b0.5_full_seed0",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 547
+    },
+    {
+      "run": "synthetic_s0_b0.5_full_seed1",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 266
+    },
+    {
+      "run": "synthetic_s0_b0.5_full_seed2",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 515
+    },
+    {
+      "run": "synthetic_s0_b0.5_full_seed3",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 511
+    },
+    {
+      "run": "synthetic_s0_b0.5_full_seed4",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 517
+    },
+    {
+      "run": "synthetic_s0_b2_full_seed0",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 570
+    },
+    {
+      "run": "synthetic_s0_b2_full_seed1",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 187
+    },
+    {
+      "run": "synthetic_s0_b2_full_seed2",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 467
+    },
+    {
+      "run": "synthetic_s0_b2_full_seed3",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 573
+    },
+    {
+      "run": "synthetic_s0_b2_full_seed4",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 539
+    },
+    {
+      "run": "synthetic_s0.1_b0.5_full_seed0",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 398
+    },
+    {
+      "run": "synthetic_s0.1_b0.5_full_seed1",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 609
+    },
+    {
+      "run": "synthetic_s0.1_b0.5_full_seed2",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 573
+    },
+    {
+      "run": "synthetic_s0.1_b0.5_full_seed3",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 627
+    },
+    {
+      "run": "synthetic_s0.1_b0.5_full_seed4",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 594
+    },
+    {
+      "run": "synthetic_s0.1_b2_full_seed0",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 611
+    },
+    {
+      "run": "synthetic_s0.1_b2_full_seed1",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 284
+    },
+    {
+      "run": "synthetic_s0.1_b2_full_seed2",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 589
+    },
+    {
+      "run": "synthetic_s0.1_b2_full_seed3",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 316
+    },
+    {
+      "run": "synthetic_s0.1_b2_full_seed4",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 499
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_full_seed0",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 380
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_full_seed1",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 683
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_full_seed2",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 616
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_full_seed3",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 410
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_full_seed4",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 408
+    },
+    {
+      "run": "synthetic_s0.2_b2_full_seed0",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 509
+    },
+    {
+      "run": "synthetic_s0.2_b2_full_seed1",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 483
+    },
+    {
+      "run": "synthetic_s0.2_b2_full_seed2",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 402
+    },
+    {
+      "run": "synthetic_s0.2_b2_full_seed3",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 427
+    },
+    {
+      "run": "synthetic_s0.2_b2_full_seed4",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 497
+    },
+    {
+      "run": "synthetic_s0.4_b0.5_full_seed0",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 346
+    },
+    {
+      "run": "synthetic_s0.4_b0.5_full_seed1",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 271
+    },
+    {
+      "run": "synthetic_s0.4_b0.5_full_seed2",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 277
+    },
+    {
+      "run": "synthetic_s0.4_b0.5_full_seed3",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 568
+    },
+    {
+      "run": "synthetic_s0.4_b0.5_full_seed4",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 407
+    },
+    {
+      "run": "synthetic_s0.4_b2_full_seed0",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 360
+    },
+    {
+      "run": "synthetic_s0.4_b2_full_seed1",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 223
+    },
+    {
+      "run": "synthetic_s0.4_b2_full_seed2",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 245
+    },
+    {
+      "run": "synthetic_s0.4_b2_full_seed3",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 212
+    },
+    {
+      "run": "synthetic_s0.4_b2_full_seed4",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 362
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_full_seed5",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 365
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_full_seed6",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 411
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_full_seed7",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 449
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_full_seed8",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 688
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_full_seed9",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 655
+    },
+    {
+      "run": "real_b1_per_game_seed0",
+      "setting": "real",
+      "replayed": true,
+      "bets": 347
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_per_game_seed0",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 174
+    },
+    {
+      "run": "real_b1_per_game_seed1",
+      "setting": "real",
+      "replayed": true,
+      "bets": 358
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_per_game_seed1",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 404
+    },
+    {
+      "run": "real_b1_per_game_seed2",
+      "setting": "real",
+      "replayed": true,
+      "bets": 358
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_per_game_seed2",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 236
+    },
+    {
+      "run": "real_b1_per_game_seed3",
+      "setting": "real",
+      "replayed": true,
+      "bets": 365
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_per_game_seed3",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 773
+    },
+    {
+      "run": "real_b1_per_game_seed4",
+      "setting": "real",
+      "replayed": true,
+      "bets": 498
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_per_game_seed4",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 448
+    },
+    {
+      "run": "real_b1_per_game_seed5",
+      "setting": "real",
+      "replayed": true,
+      "bets": 440
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_per_game_seed5",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 423
+    },
+    {
+      "run": "real_b1_per_game_seed6",
+      "setting": "real",
+      "replayed": true,
+      "bets": 439
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_per_game_seed6",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 576
+    },
+    {
+      "run": "real_b1_per_game_seed7",
+      "setting": "real",
+      "replayed": true,
+      "bets": 400
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_per_game_seed7",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 589
+    },
+    {
+      "run": "real_b1_per_game_seed8",
+      "setting": "real",
+      "replayed": true,
+      "bets": 418
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_per_game_seed8",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 769
+    },
+    {
+      "run": "real_b1_per_game_seed9",
+      "setting": "real",
+      "replayed": true,
+      "bets": 315
+    },
+    {
+      "run": "synthetic_s0.2_b0.5_per_game_seed9",
+      "setting": "synthetic",
+      "replayed": true,
+      "bets": 528
+    }
+  ]
+}

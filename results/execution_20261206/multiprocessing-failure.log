@@ -1,0 +1,204 @@
+.............s                                                           [100%]
+13 passed, 1 skipped in 0.59s
+
+START 01_data.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 01_data.ipynb 0 START
+repo:  /Users/christophe/Documents/Columbia Classes/nba-rl-staking
+
+CELL 0 DONE seconds 0.03
+CELL 01_data.ipynb 1 START
+raw data -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/data/raw
+processed data -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/data/processed
+
+CELL 1 DONE seconds 2.59
+CELL 01_data.ipynb 2 START
+34 files in /Users/christophe/Documents/Columbia Classes/nba-rl-staking/data/raw/espn_archive
+
+CELL 2 DONE seconds 0.02
+CELL 01_data.ipynb 3 START
+Kaggle CSV verified: 729eb2ead85c ...
+
+CELL 3 DONE seconds 0.01
+CELL 01_data.ipynb 4 START
+modern games: 3689 | excluded: 1
+
+CELL 4 DONE seconds 0.68
+CELL 01_data.ipynb 5 START
+total games: 10181 | older added: 6492
+
+CELL 5 DONE seconds 0.29
+CELL 01_data.ipynb 6 START
+context rows: 10181
+
+CELL 6 DONE seconds 0.26
+CELL 01_data.ipynb 7 START
+10181 games, context for 10181 of them
+
+CELL 7 DONE seconds 0.12
+CELL 01_data.ipynb 8 START
+CELL 8 DONE seconds 0.01
+CELL 01_data.ipynb 9 START
+All experiment seasons present
+
+CELL 9 DONE seconds 0.0
+CELL 01_data.ipynb 10 START
+saved to /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/01_data
+
+CELL 10 DONE seconds 0.0
+DONE 01_data.ipynb None 4.7
+..............                                                           [100%]
+14 passed in 0.30s
+
+START 03_experiments.ipynb quick
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 03_experiments.ipynb 0 START
+repo:  /Users/christophe/Documents/Columbia Classes/nba-rl-staking
+
+CELL 0 DONE seconds 0.01
+CELL 03_experiments.ipynb 1 START
+Matplotlib is building the font cache; this may take a moment.
+
+QUICK=True | runs -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/runs/quick | results -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/03_experiments_quick
+
+CELL 1 DONE seconds 9.31
+CELL 03_experiments.ipynb 3 START
+objc[82214]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[82214]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[82215]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[82215]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+Traceback (most recent call last):
+  File "/Users/christophe/Documents/ChatGPT/Reinforcement Learning Final Project/tmp/notebook03-run/run_notebooks.py", line 70, in <module>
+    execute('03_experiments.ipynb',True,AUDIT/'03_quick.executed.ipynb');verify_runs(True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/christophe/Documents/ChatGPT/Reinforcement Learning Final Project/tmp/notebook03-run/run_notebooks.py", line 49, in execute
+    client.execute_cell(c,idx)
+  File "/Users/christophe/Documents/ChatGPT/Reinforcement Learning Final Project/.venv/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/christophe/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/christophe/Documents/ChatGPT/Reinforcement Learning Final Project/.venv/lib/python3.12/site-packages/nbclient/client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "/Users/christophe/Documents/ChatGPT/Reinforcement Learning Final Project/.venv/lib/python3.12/site-packages/nbclient/client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+# Training
+# One run per (beta, seed), plus extra seeds at the headline beta for the head-to-head comparison
+exp1 = prepare(experiments.frontier_specs(seeds=SEEDS)
+               + experiments.frontier_specs(betas=(HEADLINE_BETA,), seeds=HEADLINE_SEEDS))
+t1 = experiments.results_table(experiments.run_grid(exp1, RUNS, WORKERS))
+------------------
+
+----- stdout -----
+0 finished, 11 to run, 2 worker(s)
+----- stderr -----
+objc[82214]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[82214]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[82215]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[82215]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+------------------
+
+[31m---------------------------------------------------------------------------[39m
+[31mBrokenProcessPool[39m                         Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[3][39m[32m, line 5[39m
+[32m      1[39m [38;5;66;03m# Training[39;00m
+[32m      2[39m [38;5;66;03m# One run per (beta, seed), plus extra seeds at the headline beta for the head-to-head comparison[39;00m
+[32m      3[39m exp1 = prepare(experiments.frontier_specs(seeds=SEEDS)
+[32m      4[39m                + experiments.frontier_specs(betas=(HEADLINE_BETA,), seeds=HEADLINE_SEEDS))
+[32m----> [39m[32m5[39m t1 = experiments.results_table(experiments.run_grid(exp1, RUNS, WORKERS))
+
+[36mFile [39m[32m~/Documents/Columbia Classes/nba-rl-staking/src/staking/experiments.py:230[39m, in [36mrun_grid[39m[34m(specs, out_root, workers)[39m
+[32m    228[39m futures = [pool.submit(_safe_run, spec, out_root) [38;5;28;01mfor[39;00m spec [38;5;129;01min[39;00m todo]
+[32m    229[39m [38;5;28;01mfor[39;00m k, future [38;5;129;01min[39;00m [38;5;28menumerate[39m(as_completed(futures), [32m1[39m):
+[32m--> [39m[32m230[39m     r = [30;43mfuture[39;49m[30;43m.[39;49m[30;43mresult[39;49m[30;43m([39;49m[30;43m)[39;49m
+[32m    231[39m     results.append(r)
+[32m    232[39m     report(r, k)
+
+[36mFile [39m[32m~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py:449[39m, in [36mFuture.result[39m[34m(self, timeout)[39m
+[32m    447[39m     [38;5;28;01mraise[39;00m CancelledError()
+[32m    448[39m [38;5;28;01melif[39;00m [38;5;28mself[39m._state == FINISHED:
+[32m--> [39m[32m449[39m     [38;5;28;01mreturn[39;00m [30;43mself[39;49m[30;43m.[39;49m[30;43m__get_result[39;49m[30;43m([39;49m[30;43m)[39;49m
+[32m    451[39m [38;5;28mself[39m._condition.wait(timeout)
+[32m    453[39m [38;5;28;01mif[39;00m [38;5;28mself[39m._state [38;5;129;01min[39;00m [CANCELLED, CANCELLED_AND_NOTIFIED]:
+
+[36mFile [39m[32m~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py:401[39m, in [36mFuture.__get_result[39m[34m(self)[39m
+[32m    399[39m [38;5;28;01mif[39;00m [38;5;28mself[39m._exception:
+[32m    400[39m     [38;5;28;01mtry[39;00m:
+[32m--> [39m[32m401[39m         [38;5;28;01mraise[39;00m [38;5;28mself[39m._exception
+[32m    402[39m     [38;5;28;01mfinally[39;00m:
+[32m    403[39m         [38;5;66;03m# Break a reference cycle with the exception in self._exception[39;00m
+[32m    404[39m         [38;5;28mself[39m = [38;5;28;01mNone[39;00m
+
+[31mBrokenProcessPool[39m: A process in the process pool was terminated abruptly while the future was running or pending.
+
+
+Traceback (most recent call last):
+  File "/Users/christophe/Documents/ChatGPT/Reinforcement Learning Final Project/tmp/notebook03-run/run_notebooks.py", line 70, in <module>
+    execute('03_experiments.ipynb',True,AUDIT/'03_quick.executed.ipynb');verify_runs(True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/christophe/Documents/ChatGPT/Reinforcement Learning Final Project/tmp/notebook03-run/run_notebooks.py", line 49, in execute
+    client.execute_cell(c,idx)
+  File "/Users/christophe/Documents/ChatGPT/Reinforcement Learning Final Project/.venv/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/christophe/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/christophe/Documents/ChatGPT/Reinforcement Learning Final Project/.venv/lib/python3.12/site-packages/nbclient/client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "/Users/christophe/Documents/ChatGPT/Reinforcement Learning Final Project/.venv/lib/python3.12/site-packages/nbclient/client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+# Training
+# One run per (beta, seed), plus extra seeds at the headline beta for the head-to-head comparison
+exp1 = prepare(experiments.frontier_specs(seeds=SEEDS)
+               + experiments.frontier_specs(betas=(HEADLINE_BETA,), seeds=HEADLINE_SEEDS))
+t1 = experiments.results_table(experiments.run_grid(exp1, RUNS, WORKERS))
+------------------
+
+----- stdout -----
+0 finished, 11 to run, 2 worker(s)
+----- stderr -----
+objc[82214]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[82214]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[82215]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[82215]: +[NSCheapMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+------------------
+
+[31m---------------------------------------------------------------------------[39m
+[31mBrokenProcessPool[39m                         Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[3][39m[32m, line 5[39m
+[32m      1[39m [38;5;66;03m# Training[39;00m
+[32m      2[39m [38;5;66;03m# One run per (beta, seed), plus extra seeds at the headline beta for the head-to-head comparison[39;00m
+[32m      3[39m exp1 = prepare(experiments.frontier_specs(seeds=SEEDS)
+[32m      4[39m                + experiments.frontier_specs(betas=(HEADLINE_BETA,), seeds=HEADLINE_SEEDS))
+[32m----> [39m[32m5[39m t1 = experiments.results_table(experiments.run_grid(exp1, RUNS, WORKERS))
+
+[36mFile [39m[32m~/Documents/Columbia Classes/nba-rl-staking/src/staking/experiments.py:230[39m, in [36mrun_grid[39m[34m(specs, out_root, workers)[39m
+[32m    228[39m futures = [pool.submit(_safe_run, spec, out_root) [38;5;28;01mfor[39;00m spec [38;5;129;01min[39;00m todo]
+[32m    229[39m [38;5;28;01mfor[39;00m k, future [38;5;129;01min[39;00m [38;5;28menumerate[39m(as_completed(futures), [32m1[39m):
+[32m--> [39m[32m230[39m     r = [30;43mfuture[39;49m[30;43m.[39;49m[30;43mresult[39;49m[30;43m([39;49m[30;43m)[39;49m
+[32m    231[39m     results.append(r)
+[32m    232[39m     report(r, k)
+
+[36mFile [39m[32m~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py:449[39m, in [36mFuture.result[39m[34m(self, timeout)[39m
+[32m    447[39m     [38;5;28;01mraise[39;00m CancelledError()
+[32m    448[39m [38;5;28;01melif[39;00m [38;5;28mself[39m._state == FINISHED:
+[32m--> [39m[32m449[39m     [38;5;28;01mreturn[39;00m [30;43mself[39;49m[30;43m.[39;49m[30;43m__get_result[39;49m[30;43m([39;49m[30;43m)[39;49m
+[32m    451[39m [38;5;28mself[39m._condition.wait(timeout)
+[32m    453[39m [38;5;28;01mif[39;00m [38;5;28mself[39m._state [38;5;129;01min[39;00m [CANCELLED, CANCELLED_AND_NOTIFIED]:
+
+[36mFile [39m[32m~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py:401[39m, in [36mFuture.__get_result[39m[34m(self)[39m
+[32m    399[39m [38;5;28;01mif[39;00m [38;5;28mself[39m._exception:
+[32m    400[39m     [38;5;28;01mtry[39;00m:
+[32m--> [39m[32m401[39m         [38;5;28;01mraise[39;00m [38;5;28mself[39m._exception
+[32m    402[39m     [38;5;28;01mfinally[39;00m:
+[32m    403[39m         [38;5;66;03m# Break a reference cycle with the exception in self._exception[39;00m
+[32m    404[39m         [38;5;28mself[39m = [38;5;28;01mNone[39;00m
+
+[31mBrokenProcessPool[39m: A process in the process pool was terminated abruptly while the future was running or pending.
+

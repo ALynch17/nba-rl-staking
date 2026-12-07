@@ -1,0 +1,458 @@
+..............                                                           [100%]
+14 passed in 0.48s
+
+START 01_data.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 01_data.ipynb 0 START
+repo:  /Users/christophe/Documents/Columbia Classes/nba-rl-staking
+
+CELL 0 DONE seconds 0.04
+CELL 01_data.ipynb 1 START
+raw data -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/data/raw
+processed data -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/data/processed
+
+CELL 1 DONE seconds 0.15
+CELL 01_data.ipynb 2 START
+34 files in /Users/christophe/Documents/Columbia Classes/nba-rl-staking/data/raw/espn_archive
+
+CELL 2 DONE seconds 0.02
+CELL 01_data.ipynb 3 START
+Kaggle CSV verified: 729eb2ead85c ...
+
+CELL 3 DONE seconds 0.01
+CELL 01_data.ipynb 4 START
+modern games: 3689 | excluded: 1
+
+CELL 4 DONE seconds 0.61
+CELL 01_data.ipynb 5 START
+total games: 10181 | older added: 6492
+
+CELL 5 DONE seconds 0.28
+CELL 01_data.ipynb 6 START
+context rows: 10181
+
+CELL 6 DONE seconds 0.25
+CELL 01_data.ipynb 7 START
+10181 games, context for 10181 of them
+
+CELL 7 DONE seconds 0.11
+CELL 01_data.ipynb 8 START
+CELL 8 DONE seconds 0.01
+CELL 01_data.ipynb 9 START
+All experiment seasons present
+
+CELL 9 DONE seconds 0.0
+CELL 01_data.ipynb 10 START
+saved to /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/01_data
+
+CELL 10 DONE seconds 0.0
+DONE 01_data.ipynb None 2.0
+..............                                                           [100%]
+14 passed in 0.29s
+
+START 03_experiments.ipynb quick
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 03_experiments.ipynb 0 START
+repo:  /Users/christophe/Documents/Columbia Classes/nba-rl-staking
+
+CELL 0 DONE seconds 0.01
+CELL 03_experiments.ipynb 1 START
+QUICK=True | runs -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/runs/quick | results -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/03_experiments_quick
+
+CELL 1 DONE seconds 0.42
+CELL 03_experiments.ipynb 3 START
+0 finished, 11 to run, 1 worker(s)
+
+/Users/christophe/Documents/Columbia Classes/nba-rl-staking/src/staking/agent.py:106: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  self.last_loss = float(loss)
+
+[1/11] real_b0_full_seed0: eval log growth -1.558, MDD 0.885
+
+[2/11] real_b0_full_seed1: eval log growth -1.454, MDD 0.853
+
+[3/11] real_b0.5_full_seed0: eval log growth -1.164, MDD 0.838
+
+[4/11] real_b0.5_full_seed1: eval log growth -1.373, MDD 0.841
+
+[5/11] real_b1_full_seed0: eval log growth -1.286, MDD 0.852
+
+[6/11] real_b1_full_seed1: eval log growth -1.181, MDD 0.805
+
+[7/11] real_b2_full_seed0: eval log growth -1.378, MDD 0.837
+
+[8/11] real_b2_full_seed1: eval log growth -1.631, MDD 0.839
+
+[9/11] real_b4_full_seed0: eval log growth -1.791, MDD 0.864
+
+[10/11] real_b4_full_seed1: eval log growth -1.363, MDD 0.819
+
+[11/11] real_b1_full_seed2: eval log growth -0.268, MDD 0.693
+
+CELL 3 DONE seconds 16.09
+CELL 03_experiments.ipynb 4 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_83240/1360866640.py:15: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 4 DONE seconds 0.5
+CELL 03_experiments.ipynb 5 START
+CELL 5 DONE seconds 0.18
+CELL 03_experiments.ipynb 6 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_83240/3603616554.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 6 DONE seconds 0.09
+CELL 03_experiments.ipynb 7 START
+Agent minus tuned Kelly (log growth), 20 resampled seasons: median -0.7680, 95% interval [-1.5947, +0.1071], agent ahead in 10%
+
+CELL 7 DONE seconds 1.16
+CELL 03_experiments.ipynb 9 START
+0 finished, 16 to run, 1 worker(s)
+
+[1/16] synthetic_s0_b0.5_full_seed0: eval log growth +0.398, MDD 0.473
+
+[2/16] synthetic_s0_b0.5_full_seed1: eval log growth +0.321, MDD 0.642
+
+[3/16] synthetic_s0_b2_full_seed0: eval log growth +0.419, MDD 0.501
+
+[4/16] synthetic_s0_b2_full_seed1: eval log growth +0.274, MDD 0.659
+
+[5/16] synthetic_s0.1_b0.5_full_seed0: eval log growth +0.269, MDD 0.567
+
+[6/16] synthetic_s0.1_b0.5_full_seed1: eval log growth +0.281, MDD 0.384
+
+[7/16] synthetic_s0.1_b2_full_seed0: eval log growth +0.232, MDD 0.604
+
+[8/16] synthetic_s0.1_b2_full_seed1: eval log growth +0.148, MDD 0.608
+
+[9/16] synthetic_s0.2_b0.5_full_seed0: eval log growth -0.577, MDD 0.725
+
+[10/16] synthetic_s0.2_b0.5_full_seed1: eval log growth -0.654, MDD 0.779
+
+[11/16] synthetic_s0.2_b2_full_seed0: eval log growth -0.529, MDD 0.753
+
+[12/16] synthetic_s0.2_b2_full_seed1: eval log growth -0.501, MDD 0.730
+
+[13/16] synthetic_s0.4_b0.5_full_seed0: eval log growth -1.008, MDD 0.811
+
+[14/16] synthetic_s0.4_b0.5_full_seed1: eval log growth -0.905, MDD 0.780
+
+[15/16] synthetic_s0.4_b2_full_seed0: eval log growth -0.920, MDD 0.801
+
+[16/16] synthetic_s0.4_b2_full_seed1: eval log growth -1.035, MDD 0.809
+
+CELL 9 DONE seconds 33.22
+CELL 03_experiments.ipynb 10 START
+CELL 10 DONE seconds 4.5
+CELL 03_experiments.ipynb 11 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_83240/2489086014.py:11: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 11 DONE seconds 0.08
+CELL 03_experiments.ipynb 13 START
+5 finished, 7 to run, 1 worker(s)
+
+[1/7] synthetic_s0.2_b0.5_full_seed2: eval log growth -0.293, MDD 0.660
+
+[2/7] real_b1_per_game_seed0: eval log growth -1.659, MDD 0.870
+
+[3/7] synthetic_s0.2_b0.5_per_game_seed0: eval log growth -0.571, MDD 0.736
+
+[4/7] real_b1_per_game_seed1: eval log growth -1.244, MDD 0.851
+
+[5/7] synthetic_s0.2_b0.5_per_game_seed1: eval log growth -0.274, MDD 0.675
+
+[6/7] real_b1_per_game_seed2: eval log growth -0.208, MDD 0.586
+
+[7/7] synthetic_s0.2_b0.5_per_game_seed2: eval log growth -0.468, MDD 0.724
+
+CELL 13 DONE seconds 12.88
+CELL 03_experiments.ipynb 14 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_83240/3419962962.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 14 DONE seconds 0.11
+CELL 03_experiments.ipynb 15 START
+saved to /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/03_experiments_quick
+
+CELL 15 DONE seconds 0.01
+DONE 03_experiments.ipynb True 70.1
+VERIFIED 34 quick runs
+START 03_experiments.ipynb full
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 03_experiments.ipynb 0 START
+repo:  /Users/christophe/Documents/Columbia Classes/nba-rl-staking
+
+CELL 0 DONE seconds 0.01
+CELL 03_experiments.ipynb 1 START
+QUICK=False | runs -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/runs | results -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/03_experiments
+
+CELL 1 DONE seconds 0.49
+CELL 03_experiments.ipynb 3 START
+0 finished, 30 to run, 1 worker(s)
+
+/Users/christophe/Documents/Columbia Classes/nba-rl-staking/src/staking/agent.py:106: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  self.last_loss = float(loss)
+
+[1/30] real_b0_full_seed0: eval log growth -0.652, MDD 0.631
+
+[2/30] real_b0_full_seed1: eval log growth -1.677, MDD 0.907
+
+[3/30] real_b0_full_seed2: eval log growth -0.647, MDD 0.665
+
+[4/30] real_b0_full_seed3: eval log growth -1.098, MDD 0.797
+
+[5/30] real_b0_full_seed4: eval log growth -0.781, MDD 0.758
+
+[6/30] real_b0.5_full_seed0: eval log growth -0.599, MDD 0.635
+
+[7/30] real_b0.5_full_seed1: eval log growth -0.356, MDD 0.543
+
+[8/30] real_b0.5_full_seed2: eval log growth -0.613, MDD 0.657
+
+[9/30] real_b0.5_full_seed3: eval log growth -0.639, MDD 0.710
+
+[10/30] real_b0.5_full_seed4: eval log growth -0.595, MDD 0.765
+
+[11/30] real_b1_full_seed0: eval log growth -0.701, MDD 0.673
+
+[12/30] real_b1_full_seed1: eval log growth -0.383, MDD 0.619
+
+[13/30] real_b1_full_seed2: eval log growth -0.478, MDD 0.654
+
+[14/30] real_b1_full_seed3: eval log growth -1.154, MDD 0.780
+
+[15/30] real_b1_full_seed4: eval log growth -1.168, MDD 0.815
+
+[16/30] real_b2_full_seed0: eval log growth -0.805, MDD 0.791
+
+[17/30] real_b2_full_seed1: eval log growth -0.619, MDD 0.637
+
+[18/30] real_b2_full_seed2: eval log growth -0.786, MDD 0.720
+
+[19/30] real_b2_full_seed3: eval log growth -1.642, MDD 0.862
+
+[20/30] real_b2_full_seed4: eval log growth -1.419, MDD 0.838
+
+[21/30] real_b4_full_seed0: eval log growth -1.553, MDD 0.838
+
+[22/30] real_b4_full_seed1: eval log growth -1.095, MDD 0.807
+
+[23/30] real_b4_full_seed2: eval log growth -1.388, MDD 0.851
+
+[24/30] real_b4_full_seed3: eval log growth -0.444, MDD 0.447
+
+[25/30] real_b4_full_seed4: eval log growth -1.097, MDD 0.787
+
+[26/30] real_b1_full_seed5: eval log growth -1.410, MDD 0.846
+
+[27/30] real_b1_full_seed6: eval log growth -1.138, MDD 0.751
+
+[28/30] real_b1_full_seed7: eval log growth -1.628, MDD 0.873
+
+[29/30] real_b1_full_seed8: eval log growth -0.341, MDD 0.607
+
+[30/30] real_b1_full_seed9: eval log growth -0.385, MDD 0.508
+
+CELL 3 DONE seconds 214.64
+CELL 03_experiments.ipynb 4 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_84325/1360866640.py:15: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 4 DONE seconds 0.27
+CELL 03_experiments.ipynb 5 START
+CELL 5 DONE seconds 0.2
+CELL 03_experiments.ipynb 6 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_84325/3603616554.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 6 DONE seconds 0.11
+CELL 03_experiments.ipynb 7 START
+Agent minus tuned Kelly (log growth), 500 resampled seasons: median -0.7747, 95% interval [-1.4266, +0.1256], agent ahead in 4%
+
+CELL 7 DONE seconds 76.43
+CELL 03_experiments.ipynb 9 START
+0 finished, 40 to run, 1 worker(s)
+
+[1/40] synthetic_s0_b0.5_full_seed0: eval log growth +0.197, MDD 0.648
+
+[2/40] synthetic_s0_b0.5_full_seed1: eval log growth +0.471, MDD 0.579
+
+[3/40] synthetic_s0_b0.5_full_seed2: eval log growth +0.409, MDD 0.604
+
+[4/40] synthetic_s0_b0.5_full_seed3: eval log growth +0.351, MDD 0.515
+
+[5/40] synthetic_s0_b0.5_full_seed4: eval log growth +0.430, MDD 0.616
+
+[6/40] synthetic_s0_b2_full_seed0: eval log growth +0.519, MDD 0.499
+
+[7/40] synthetic_s0_b2_full_seed1: eval log growth +0.195, MDD 0.437
+
+[8/40] synthetic_s0_b2_full_seed2: eval log growth +0.211, MDD 0.584
+
+[9/40] synthetic_s0_b2_full_seed3: eval log growth +0.364, MDD 0.511
+
+[10/40] synthetic_s0_b2_full_seed4: eval log growth +0.389, MDD 0.611
+
+[11/40] synthetic_s0.1_b0.5_full_seed0: eval log growth +0.222, MDD 0.567
+
+[12/40] synthetic_s0.1_b0.5_full_seed1: eval log growth +0.235, MDD 0.516
+
+[13/40] synthetic_s0.1_b0.5_full_seed2: eval log growth +0.047, MDD 0.650
+
+[14/40] synthetic_s0.1_b0.5_full_seed3: eval log growth +0.054, MDD 0.569
+
+[15/40] synthetic_s0.1_b0.5_full_seed4: eval log growth +0.208, MDD 0.612
+
+[16/40] synthetic_s0.1_b2_full_seed0: eval log growth +0.393, MDD 0.529
+
+[17/40] synthetic_s0.1_b2_full_seed1: eval log growth +0.264, MDD 0.385
+
+[18/40] synthetic_s0.1_b2_full_seed2: eval log growth +0.180, MDD 0.550
+
+[19/40] synthetic_s0.1_b2_full_seed3: eval log growth +0.178, MDD 0.412
+
+[20/40] synthetic_s0.1_b2_full_seed4: eval log growth +0.125, MDD 0.560
+
+[21/40] synthetic_s0.2_b0.5_full_seed0: eval log growth -0.384, MDD 0.742
+
+[22/40] synthetic_s0.2_b0.5_full_seed1: eval log growth -0.487, MDD 0.733
+
+[23/40] synthetic_s0.2_b0.5_full_seed2: eval log growth -0.468, MDD 0.690
+
+[24/40] synthetic_s0.2_b0.5_full_seed3: eval log growth -0.204, MDD 0.588
+
+[25/40] synthetic_s0.2_b0.5_full_seed4: eval log growth -0.434, MDD 0.669
+
+[26/40] synthetic_s0.2_b2_full_seed0: eval log growth -0.198, MDD 0.678
+
+[27/40] synthetic_s0.2_b2_full_seed1: eval log growth -0.420, MDD 0.685
+
+[28/40] synthetic_s0.2_b2_full_seed2: eval log growth -0.274, MDD 0.648
+
+[29/40] synthetic_s0.2_b2_full_seed3: eval log growth -0.287, MDD 0.656
+
+[30/40] synthetic_s0.2_b2_full_seed4: eval log growth -0.217, MDD 0.600
+
+[31/40] synthetic_s0.4_b0.5_full_seed0: eval log growth -0.956, MDD 0.792
+
+[32/40] synthetic_s0.4_b0.5_full_seed1: eval log growth -0.962, MDD 0.718
+
+[33/40] synthetic_s0.4_b0.5_full_seed2: eval log growth -0.815, MDD 0.743
+
+[34/40] synthetic_s0.4_b0.5_full_seed3: eval log growth -1.178, MDD 0.781
+
+[35/40] synthetic_s0.4_b0.5_full_seed4: eval log growth -0.980, MDD 0.805
+
+[36/40] synthetic_s0.4_b2_full_seed0: eval log growth -1.058, MDD 0.817
+
+[37/40] synthetic_s0.4_b2_full_seed1: eval log growth -0.523, MDD 0.587
+
+[38/40] synthetic_s0.4_b2_full_seed2: eval log growth -0.930, MDD 0.796
+
+[39/40] synthetic_s0.4_b2_full_seed3: eval log growth -0.773, MDD 0.726
+
+[40/40] synthetic_s0.4_b2_full_seed4: eval log growth -1.168, MDD 0.831
+
+CELL 9 DONE seconds 357.43
+CELL 03_experiments.ipynb 10 START
+CELL 10 DONE seconds 4.85
+CELL 03_experiments.ipynb 11 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_84325/2489086014.py:11: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 11 DONE seconds 0.08
+CELL 03_experiments.ipynb 13 START
+15 finished, 25 to run, 1 worker(s)
+
+[1/25] synthetic_s0.2_b0.5_full_seed5: eval log growth -0.312, MDD 0.631
+
+[2/25] synthetic_s0.2_b0.5_full_seed6: eval log growth -0.544, MDD 0.739
+
+[3/25] synthetic_s0.2_b0.5_full_seed7: eval log growth -0.071, MDD 0.521
+
+[4/25] synthetic_s0.2_b0.5_full_seed8: eval log growth -0.512, MDD 0.732
+
+[5/25] synthetic_s0.2_b0.5_full_seed9: eval log growth -0.528, MDD 0.740
+
+[6/25] real_b1_per_game_seed0: eval log growth -1.703, MDD 0.892
+
+[7/25] synthetic_s0.2_b0.5_per_game_seed0: eval log growth -0.450, MDD 0.609
+
+[8/25] real_b1_per_game_seed1: eval log growth -0.787, MDD 0.726
+
+[9/25] synthetic_s0.2_b0.5_per_game_seed1: eval log growth -0.350, MDD 0.632
+
+[10/25] real_b1_per_game_seed2: eval log growth -1.533, MDD 0.856
+
+[11/25] synthetic_s0.2_b0.5_per_game_seed2: eval log growth -0.747, MDD 0.756
+
+[12/25] real_b1_per_game_seed3: eval log growth -0.381, MDD 0.639
+
+[13/25] synthetic_s0.2_b0.5_per_game_seed3: eval log growth -0.007, MDD 0.544
+
+[14/25] real_b1_per_game_seed4: eval log growth -1.493, MDD 0.879
+
+[15/25] synthetic_s0.2_b0.5_per_game_seed4: eval log growth -0.320, MDD 0.595
+
+[16/25] real_b1_per_game_seed5: eval log growth -0.663, MDD 0.741
+
+[17/25] synthetic_s0.2_b0.5_per_game_seed5: eval log growth -0.406, MDD 0.711
+
+[18/25] real_b1_per_game_seed6: eval log growth -1.117, MDD 0.765
+
+[19/25] synthetic_s0.2_b0.5_per_game_seed6: eval log growth -0.390, MDD 0.664
+
+[20/25] real_b1_per_game_seed7: eval log growth -1.441, MDD 0.815
+
+[21/25] synthetic_s0.2_b0.5_per_game_seed7: eval log growth -0.612, MDD 0.706
+
+[22/25] real_b1_per_game_seed8: eval log growth -1.741, MDD 0.878
+
+[23/25] synthetic_s0.2_b0.5_per_game_seed8: eval log growth -0.012, MDD 0.523
+
+[24/25] real_b1_per_game_seed9: eval log growth -1.246, MDD 0.748
+
+[25/25] synthetic_s0.2_b0.5_per_game_seed9: eval log growth -0.459, MDD 0.691
+
+CELL 13 DONE seconds 223.04
+CELL 03_experiments.ipynb 14 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_84325/3419962962.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 14 DONE seconds 0.15
+CELL 03_experiments.ipynb 15 START
+saved to /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/03_experiments
+
+CELL 15 DONE seconds 0.02
+DONE 03_experiments.ipynb False 878.9
+VERIFIED 95 full runs
+START 04_final_and_figures.ipynb full
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 04_final_and_figures.ipynb 0 START
+repo:  /Users/christophe/Documents/Columbia Classes/nba-rl-staking
+
+CELL 0 DONE seconds 0.01
+CELL 04_final_and_figures.ipynb 1 START
+CELL 1 DONE seconds 0.01
+CELL 04_final_and_figures.ipynb 2 START
+CELL 2 DONE seconds 0.45
+CELL 04_final_and_figures.ipynb 3 START
+20 frozen agents; tuned Kelly fraction at beta=1: 0
+
+CELL 3 DONE seconds 0.14
+CELL 04_final_and_figures.ipynb 4 START
+Final test NOT run 
+
+CELL 4 DONE seconds 0.0
+CELL 04_final_and_figures.ipynb 5 START
+CELL 5 DONE seconds 0.0
+CELL 04_final_and_figures.ipynb 6 START
+CELL 6 DONE seconds 0.0
+CELL 04_final_and_figures.ipynb 7 START
+copied 10 files to /Users/christophe/Documents/Columbia Classes/nba-rl-staking/report/figures: ['baseline_frontier', 'exp1_frontier', 'exp1_learning_curves', 'exp2_advantage_vs_sigma', 'exp3_lambda_vs_drawdown']
+
+CELL 7 DONE seconds 0.01
+DONE 04_final_and_figures.ipynb False 1.2
+ALL_NOTEBOOKS_COMPLETE_FINAL_TEST_DISABLED
