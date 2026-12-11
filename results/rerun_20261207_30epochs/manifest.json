@@ -1,0 +1,27 @@
+{
+  "source_sha256": {
+    "src/staking/build.py": "ea6d7a62dd5ef6a263be84517b903ebb8d811c02699f6200096a208593d46a53",
+    "src/staking/synthetic.py": "692ef280d48d176c05bfe4d677e97fa383546b2d0e0dfae3619d2188d45e804f",
+    "src/staking/elo.py": "43914fd173ab1b915ffb613385b5402f3f65431aa9083b7d6eeee934de956100",
+    "src/staking/config.py": "acf7846d266ef28c5f84367a4b4bc304ef31dde02793c7b1f8ccce39e9bf48c6",
+    "src/staking/env.py": "401d588467208ae398d63cec8e522533aa9f72bc28fc51441436b2971c69ed24",
+    "src/staking/io.py": "d839728cb2bf5e84cbf4e10d42b4d364a60805b83646fd3c955dd5616406be6c",
+    "src/staking/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/staking/experiments.py": "741c1bb428b4d43df0f31bd139e223cbb3033ef3a05227b7022a1aad70aacdb3",
+    "src/staking/context.py": "cd31fd1f2665061e6248246268eec9a779d75852e7816b33738f381bb6147fbd",
+    "src/staking/agent.py": "4c845c1573e0746994f1a1f3a54f1656d92fe9e89962b9e8bcbc3f6916251823",
+    "src/staking/policies.py": "72a1d1f6c81811eab68308542b601171c08985947669219a55412d5069c5f488",
+    "src/staking/data.py": "1382c839ba9b5ef41be2ae2764e4d526bb91f9eb2365515fce6b93a333469792"
+  },
+  "data_sha256": {
+    "/Users/christophe/Documents/Columbia Classes/nba-rl-staking/data/processed/nba_expanded_benchmark.csv": "9ca85d26f4d21973d90428a230d631b436298055a0dc9ac06ae57264bdbe5432",
+    "/Users/christophe/Documents/Columbia Classes/nba-rl-staking/data/processed/nba_expanded_context.csv": "75fc8c3f23b710e2a075abd51d727ba4db95d6d8b4e1ef839c8fb61b42193335"
+  },
+  "notebook_sha256": "0ae2a9a9f36860f70e8ee2bdb03ee0c55f51cc3d16ebbc64c2536dfe763a341c",
+  "git_head": "bc47c208fded1a48dfd3a613db0073239ee3e787",
+  "epochs": 30,
+  "gamma": 0.99,
+  "reward_scale": 100.0,
+  "seed_policy": "Same configured seeds; fresh training, no previous result reuse.",
+  "execution_adjustments": "Two spawn workers avoid macOS fork crash; separate STAKING_RESULTS; QUICK=False."
+}

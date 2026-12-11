@@ -1,0 +1,259 @@
+..............                                                           [100%]
+14 passed in 0.56s
+
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 0 START
+repo:  /Users/christophe/Documents/Columbia Classes/nba-rl-staking
+
+CELL 0 DONE 0.04 seconds
+CELL 1 START
+Matplotlib is building the font cache; this may take a moment.
+
+QUICK=False | runs -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/rerun_20261207_30epochs/runs/v2 | results -> /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/rerun_20261207_30epochs/03_experiments
+
+CELL 1 DONE 16.49 seconds
+CELL 3 START
+0 finished, 30 to run, 2 worker(s)
+
+[1/30] real_b0_full_seed0: eval log growth -0.152, MDD 0.273
+
+[2/30] real_b0_full_seed1: eval log growth -0.082, MDD 0.132
+
+[3/30] real_b0_full_seed2: eval log growth -0.157, MDD 0.274
+
+[4/30] real_b0_full_seed3: eval log growth -0.034, MDD 0.112
+
+[5/30] real_b0_full_seed4: eval log growth +0.255, MDD 0.129
+
+[6/30] real_b0.5_full_seed0: eval log growth +0.245, MDD 0.264
+
+[7/30] real_b0.5_full_seed1: eval log growth -0.368, MDD 0.394
+
+[8/30] real_b0.5_full_seed2: eval log growth -1.245, MDD 0.741
+
+[9/30] real_b0.5_full_seed3: eval log growth -0.080, MDD 0.187
+
+[10/30] real_b0.5_full_seed4: eval log growth +0.199, MDD 0.185
+
+[11/30] real_b1_full_seed0: eval log growth +0.329, MDD 0.144
+
+[12/30] real_b1_full_seed1: eval log growth +0.276, MDD 0.045
+
+[13/30] real_b1_full_seed2: eval log growth +0.061, MDD 0.046
+
+[14/30] real_b1_full_seed3: eval log growth +0.108, MDD 0.092
+
+[15/30] real_b1_full_seed4: eval log growth +0.067, MDD 0.163
+
+[16/30] real_b2_full_seed0: eval log growth +0.168, MDD 0.362
+
+[17/30] real_b2_full_seed1: eval log growth +0.054, MDD 0.156
+
+[18/30] real_b2_full_seed2: eval log growth +0.150, MDD 0.025
+
+[19/30] real_b2_full_seed3: eval log growth -0.023, MDD 0.161
+
+[20/30] real_b2_full_seed4: eval log growth -0.030, MDD 0.122
+
+[21/30] real_b4_full_seed0: eval log growth +0.134, MDD 0.183
+
+[22/30] real_b4_full_seed1: eval log growth +0.115, MDD 0.032
+
+[23/30] real_b4_full_seed2: eval log growth +0.227, MDD 0.040
+
+[24/30] real_b4_full_seed3: eval log growth -0.056, MDD 0.061
+
+[25/30] real_b4_full_seed4: eval log growth +0.217, MDD 0.057
+
+[26/30] real_b1_full_seed5: eval log growth +0.191, MDD 0.094
+
+[27/30] real_b1_full_seed6: eval log growth +0.022, MDD 0.041
+
+[28/30] real_b1_full_seed7: eval log growth -0.150, MDD 0.168
+
+[29/30] real_b1_full_seed8: eval log growth +0.282, MDD 0.246
+
+[30/30] real_b1_full_seed9: eval log growth -0.167, MDD 0.246
+
+CELL 3 DONE 732.39 seconds
+CELL 4 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_40221/1360866640.py:15: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 4 DONE 0.4 seconds
+CELL 5 START
+CELL 5 DONE 0.36 seconds
+CELL 6 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_40221/3603616554.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 6 DONE 0.2 seconds
+CELL 7 START
+Agent minus tuned Kelly (log growth), 500 resampled seasons: median +0.0452, 95% interval [-0.2484, +0.3273], agent ahead in 63%
+
+CELL 7 DONE 225.37 seconds
+CELL 9 START
+0 finished, 40 to run, 2 worker(s)
+
+[1/40] synthetic_s0_b0.5_full_seed1: eval log growth +0.282, MDD 0.544
+
+[2/40] synthetic_s0_b0.5_full_seed0: eval log growth +0.392, MDD 0.555
+
+[3/40] synthetic_s0_b0.5_full_seed2: eval log growth +0.358, MDD 0.600
+
+[4/40] synthetic_s0_b0.5_full_seed3: eval log growth +0.345, MDD 0.630
+
+[5/40] synthetic_s0_b0.5_full_seed4: eval log growth +0.432, MDD 0.612
+
+[6/40] synthetic_s0_b2_full_seed0: eval log growth +0.217, MDD 0.650
+
+[7/40] synthetic_s0_b2_full_seed1: eval log growth +0.426, MDD 0.560
+
+[8/40] synthetic_s0_b2_full_seed2: eval log growth +0.439, MDD 0.629
+
+[9/40] synthetic_s0_b2_full_seed3: eval log growth +0.358, MDD 0.548
+
+[10/40] synthetic_s0_b2_full_seed4: eval log growth +0.407, MDD 0.584
+
+[11/40] synthetic_s0.1_b0.5_full_seed0: eval log growth -0.008, MDD 0.627
+
+[12/40] synthetic_s0.1_b0.5_full_seed1: eval log growth +0.101, MDD 0.599
+
+[13/40] synthetic_s0.1_b0.5_full_seed2: eval log growth +0.222, MDD 0.568
+
+[14/40] synthetic_s0.1_b0.5_full_seed3: eval log growth +0.085, MDD 0.666
+
+[15/40] synthetic_s0.1_b0.5_full_seed4: eval log growth +0.077, MDD 0.481
+
+[16/40] synthetic_s0.1_b2_full_seed0: eval log growth +0.168, MDD 0.552
+
+[17/40] synthetic_s0.1_b2_full_seed1: eval log growth +0.164, MDD 0.576
+
+[18/40] synthetic_s0.1_b2_full_seed2: eval log growth +0.092, MDD 0.510
+
+[19/40] synthetic_s0.1_b2_full_seed3: eval log growth +0.315, MDD 0.320
+
+[20/40] synthetic_s0.1_b2_full_seed4: eval log growth +0.160, MDD 0.466
+
+[21/40] synthetic_s0.2_b0.5_full_seed0: eval log growth -0.527, MDD 0.694
+
+[22/40] synthetic_s0.2_b0.5_full_seed1: eval log growth -0.090, MDD 0.457
+
+[23/40] synthetic_s0.2_b0.5_full_seed2: eval log growth -0.179, MDD 0.582
+
+[24/40] synthetic_s0.2_b0.5_full_seed3: eval log growth -0.426, MDD 0.640
+
+[25/40] synthetic_s0.2_b0.5_full_seed4: eval log growth -0.085, MDD 0.552
+
+[26/40] synthetic_s0.2_b2_full_seed0: eval log growth -0.130, MDD 0.603
+
+[27/40] synthetic_s0.2_b2_full_seed1: eval log growth -0.114, MDD 0.578
+
+[28/40] synthetic_s0.2_b2_full_seed2: eval log growth -0.243, MDD 0.573
+
+[29/40] synthetic_s0.2_b2_full_seed3: eval log growth -0.531, MDD 0.709
+
+[30/40] synthetic_s0.2_b2_full_seed4: eval log growth -0.143, MDD 0.572
+
+[31/40] synthetic_s0.4_b0.5_full_seed0: eval log growth +0.022, MDD 0.038
+
+[32/40] synthetic_s0.4_b0.5_full_seed1: eval log growth -0.014, MDD 0.024
+
+[33/40] synthetic_s0.4_b0.5_full_seed2: eval log growth -0.383, MDD 0.563
+
+[34/40] synthetic_s0.4_b0.5_full_seed3: eval log growth -0.319, MDD 0.480
+
+[35/40] synthetic_s0.4_b2_full_seed0: eval log growth -0.146, MDD 0.286
+
+[36/40] synthetic_s0.4_b0.5_full_seed4: eval log growth -0.251, MDD 0.340
+
+[37/40] synthetic_s0.4_b2_full_seed1: eval log growth -0.274, MDD 0.387
+
+[38/40] synthetic_s0.4_b2_full_seed2: eval log growth +0.005, MDD 0.000
+
+[39/40] synthetic_s0.4_b2_full_seed3: eval log growth -0.048, MDD 0.104
+
+[40/40] synthetic_s0.4_b2_full_seed4: eval log growth -0.048, MDD 0.182
+
+CELL 9 DONE 1154.8 seconds
+CELL 10 START
+CELL 10 DONE 457.7 seconds
+CELL 11 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_40221/2489086014.py:11: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 11 DONE 0.16 seconds
+CELL 13 START
+15 finished, 25 to run, 2 worker(s)
+
+[1/25] synthetic_s0.2_b0.5_full_seed6: eval log growth -0.052, MDD 0.560
+
+[2/25] synthetic_s0.2_b0.5_full_seed5: eval log growth -0.004, MDD 0.004
+
+[3/25] synthetic_s0.2_b0.5_full_seed7: eval log growth -0.066, MDD 0.421
+
+[4/25] synthetic_s0.2_b0.5_full_seed8: eval log growth +0.037, MDD 0.286
+
+[5/25] real_b1_per_game_seed0: eval log growth -1.005, MDD 0.719
+
+[6/25] synthetic_s0.2_b0.5_full_seed9: eval log growth -0.434, MDD 0.724
+
+[7/25] real_b1_per_game_seed1: eval log growth -0.722, MDD 0.722
+
+[8/25] synthetic_s0.2_b0.5_per_game_seed0: eval log growth -0.115, MDD 0.527
+
+[9/25] real_b1_per_game_seed2: eval log growth -0.893, MDD 0.691
+
+[10/25] synthetic_s0.2_b0.5_per_game_seed1: eval log growth -0.356, MDD 0.698
+
+[11/25] real_b1_per_game_seed3: eval log growth -0.117, MDD 0.515
+
+[12/25] synthetic_s0.2_b0.5_per_game_seed2: eval log growth -0.302, MDD 0.587
+
+[13/25] real_b1_per_game_seed4: eval log growth -1.158, MDD 0.843
+
+[14/25] synthetic_s0.2_b0.5_per_game_seed3: eval log growth -0.341, MDD 0.605
+
+[15/25] real_b1_per_game_seed5: eval log growth -1.043, MDD 0.756
+
+[16/25] synthetic_s0.2_b0.5_per_game_seed4: eval log growth -0.046, MDD 0.486
+
+[17/25] real_b1_per_game_seed6: eval log growth -0.333, MDD 0.634
+
+[18/25] synthetic_s0.2_b0.5_per_game_seed5: eval log growth -0.079, MDD 0.495
+
+[19/25] synthetic_s0.2_b0.5_per_game_seed6: eval log growth -0.044, MDD 0.437
+
+[20/25] real_b1_per_game_seed7: eval log growth -1.613, MDD 0.860
+
+[21/25] real_b1_per_game_seed8: eval log growth -0.861, MDD 0.769
+
+[22/25] synthetic_s0.2_b0.5_per_game_seed7: eval log growth -0.243, MDD 0.633
+
+[23/25] synthetic_s0.2_b0.5_per_game_seed8: eval log growth -0.403, MDD 0.674
+
+[24/25] real_b1_per_game_seed9: eval log growth -1.636, MDD 0.879
+
+[25/25] synthetic_s0.2_b0.5_per_game_seed9: eval log growth +0.013, MDD 0.542
+
+CELL 13 DONE 1132.65 seconds
+CELL 14 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_40221/3419962962.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 14 DONE 0.45 seconds
+CELL 15 START
+saved to /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/rerun_20261207_30epochs/03_experiments
+
+CELL 15 DONE 0.03 seconds
+Traceback (most recent call last):
+  File "/Users/christophe/Documents/ChatGPT/Reinforcement Learning Final Project/tmp/notebook03-run/rerun_20261207.py", line 50, in <module>
+    p=e.RUNS_DIR/name;r=json.loads((p/'result.json').read_text());h=json.loads((p/'history.json').read_text())
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/christophe/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/christophe/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/rerun_20261207_30epochs/runs/real_b0_full_seed0/result.json'

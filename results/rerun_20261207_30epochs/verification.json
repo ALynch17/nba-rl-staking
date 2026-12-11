@@ -1,0 +1,10 @@
+{
+  "all_checks_passed": true,
+  "runs": 95,
+  "epochs_each": 30,
+  "history_epochs_checked": 2850,
+  "checkpoint_replays": 95,
+  "synthetic_replay_scope": "First evaluation draw replayed; all 20 recorded draws checked against aggregate metrics.",
+  "final_test_evaluated": false,
+  "sources_unchanged": true
+}

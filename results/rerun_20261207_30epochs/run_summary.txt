@@ -1,0 +1,48 @@
+Notebook 3 full rerun - December 7, 2026
+
+Completed 95 freshly trained configurations, 30 epochs each, with 500 bootstrap
+samples. No old training result was reused. Notebook 3 was saved as
+03_experiments.executed.ipynb in this folder; the original notebook is unchanged.
+All 14 tests passed. All 95 selected checkpoints passed replay verification;
+2,850 epoch records were checked. Synthetic checkpoints were replayed on the
+first saved evaluation draw, with all 20 recorded draws checked against means.
+Model and data hashes are in manifest.json. No scientific source was changed.
+Two spawn workers were used to avoid the earlier macOS fork crash.
+
+This is a revised training setup, not an exact reproduction of the ten-epoch run.
+Current project settings: epochs=30, gamma=0.99, reward_scale=100.
+Previous run: epochs=10, gamma=1.0, reward_scale=1.
+Changing these together does not isolate which change caused improvement.
+Same train/selection/development evaluation seasons, seed lists and headline settings.
+
+Real-data headline, beta=1, full state, ten seeds:
+Median final bankroll: $1,091.83 from $1,000 (previous: $408.42).
+Profitable / beating tuned Kelly (skip): 8/10 (previous: 0/10).
+Median maximum drawdown: 11.9% (previous: 71.2%).
+Median bets: 85; median share of opportunities skipped: 83.9%.
+This is more selective behavior, not a high-frequency profitable policy.
+Seed median log-growth difference versus tuned Kelly: +0.0876,
+95% seed-bootstrap interval [-0.0414, +0.2757].
+500 game-night resamples, agent-group minus tuned Kelly: median +0.0452,
+95% interval [-0.2484, +0.3273], ahead in 63% of resamples.
+Intervals cross zero: an advantage over skip has not been established.
+
+Synthetic forecasts:
+Near-accurate forecasts yielded positive growth, but no consistent advantage
+against tuned Kelly. Sigma=0.1, beta=2 showed median advantage +0.1644 log growth
+(interval [0.0924, 0.3151]) against tuned Kelly, which selected skip.
+At sigma=0.2 and 0.4 both agent settings had negative median log growth and
+negative median advantage over skip. Conditional simulated evidence only.
+
+State ablation:
+Real full-minus-per-game log-growth difference: median +1.1839,
+interval [0.6766, 1.3439], positive for all ten paired seeds.
+Synthetic difference: median +0.0336, interval [-0.2098, 0.1943].
+Full state improved real-data growth relative to this per-game agent;
+no clear synthetic growth improvement was established. These differences do not
+prove the benefit of any individual feature or a universal algorithm ranking.
+
+No 2025-26 final assessment was run. Notebook 4 was not rerun for this request.
+No GitHub push was made. Previous run and PDF remain the ten-epoch results.
+The initial audit path used the pre-v2 layout; corrected verification used runs/v2
+without retraining. See verification.json for the successful final audit.
