@@ -1,0 +1,82 @@
+{
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_full_seed0": {
+    "selected_sha256": "a7ca3c2e78cae97868f30eccca4af542da153dac75f5e60e53817312a1fe6896",
+    "result_sha256": "6afaf3925f7b33a741396442ce9f96214bccd39960c690203b7dceff9761b92a"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_full_seed1": {
+    "selected_sha256": "eda8296e91e4563d52033e8868e29f97c3441d9ec5ab4e4da8c76170d05e1aff",
+    "result_sha256": "ebf67fbb5670d170fc744f408240f9abc41d829c692d09e67c2d4aed5d81dce7"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_full_seed2": {
+    "selected_sha256": "56c99b10445f03bb445efea1db264d0dc4bf79fb8275c095a854e46e1a59888e",
+    "result_sha256": "246eef8fb4ce4c3aeeb8f9b5264a3a71e6015cd499129775b1f3bac261233773"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_full_seed3": {
+    "selected_sha256": "80c58fa81178204b32b9000a5ec18776260f9bde3aee6869c15dc880832305fe",
+    "result_sha256": "7734356e55a77eddced71c9d3b1246cc960ea226866bbd59ab5df6af74427544"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_full_seed4": {
+    "selected_sha256": "d2bfbabb2e858807314a3c1ea4ee261c28dada24fcd9f2dfc37bb181524fe19f",
+    "result_sha256": "a698daf8e456dbd1d4b8c0e4d6a7819a573d85525830b91448174c499d276668"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_full_seed5": {
+    "selected_sha256": "9886440b6b17192476275368fbbf0785f21aef0b1f8df5795bde2d65a98b7881",
+    "result_sha256": "6dd43c072c536495f336e845cee1c8ecf3cebcdd3278cbef7fb3c70dd8946398"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_full_seed6": {
+    "selected_sha256": "2f07368dd29f5272b738ac55dbc067459e04508a8c6a22192ecb55630f924354",
+    "result_sha256": "a60a6ee1f8304f97f1179e4a66c2dc069d28dd04e5fcf0378529aa6e143d0806"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_full_seed7": {
+    "selected_sha256": "938e10b06c9455759756275edae6f7e496334f7a7761bb1b39bed46bb8d8937e",
+    "result_sha256": "51e07f41acfbdb8043fd01c81cf1a6934522f55d4fc3b296e6426807045ed6ad"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_full_seed8": {
+    "selected_sha256": "d0bba99b013966eaa520c1594a62592c9d75311791b1a223f26b4fe66f823770",
+    "result_sha256": "637512d8ecd9965087bd59e3defc78e68cb10ca818e07c7938ed18e138ba39dc"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_full_seed9": {
+    "selected_sha256": "4665d32d80c4fc8aaf8a872427ebddd0d5371c35d4b824a04c65771485f92d08",
+    "result_sha256": "bdfd417db30ab426d6c117d7c5c97dde8b1aafc9dc7b4494244810eff2e12097"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_per_game_seed0": {
+    "selected_sha256": "1c004aa772647c2da871038cd25e5e6234763d5347f99be1b03afc3266c17411",
+    "result_sha256": "61b600eac92e0e668e766c40ee101e6533309d2d7e44330a32c5447d2c10b102"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_per_game_seed1": {
+    "selected_sha256": "c1af41c6136fd4d5db14fbd86157068b518ea0a79cbf7ad14097a39b84e9484d",
+    "result_sha256": "75449e20e6b2234c86aa3b4997aaa399a67f8f092c15b28a14e8490dd20aae08"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_per_game_seed2": {
+    "selected_sha256": "8e46a359880303ef6177ac467b391de6d3151fb5fdfb48c18cdcde16e3875a10",
+    "result_sha256": "4b1a4c89768b1b879cb6eaefd5c63683d0313a7cbaa99b2a6bed9dfff65d2b95"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_per_game_seed3": {
+    "selected_sha256": "a860dd22cff95c876737d16fb95e162896900d9ac79cbbf49a6a50199c708229",
+    "result_sha256": "28ee8652687bcd0a10b46fbb06970f7a7144cc5b0140aa0875c78a64aa219c7d"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_per_game_seed4": {
+    "selected_sha256": "18d4c1990126f457dddd489f7be062626ecb2b32069a67fba0c15750ce524776",
+    "result_sha256": "ef5ad00c93c3156e6e4648574ed367c62c2a240bb5f738e6849ff585dcb4a8d7"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_per_game_seed5": {
+    "selected_sha256": "504a8900618aed735e67b28c5de3048fce2ef0bf10be4bb19583f932c6511850",
+    "result_sha256": "31879b92c2c2332a560bccfe3f83115b4589e9adb7a7a9a49954acf3dcbe36a9"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_per_game_seed6": {
+    "selected_sha256": "e03d6079c067c4d80980e0228826d68a3e6406305617161f4c032b809b8e7e63",
+    "result_sha256": "e8cf0fa47ceec756113a4a5f1db2c17cee5068ffcaec9550de1be775d8af1773"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_per_game_seed7": {
+    "selected_sha256": "319747a66fe6dc648e163a27af89a82f36a04e73b3302f9f213963bbaa800579",
+    "result_sha256": "30d87191a44575aded354eec7f4b83ce6e1a4c9b6ea330f115acd54f2a777e48"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_per_game_seed8": {
+    "selected_sha256": "1de97833ad3f578ead045ef80f1e6861921e8d2f89903676dc4bc0adcbf1559a",
+    "result_sha256": "21509ac39c5a9effbaf86e4cf2c6557cc9f8a41b8f7b1b4a1d7f770db0b56be1"
+  },
+  "results/rerun_20261207_30epochs/runs/v2/real_b1_per_game_seed9": {
+    "selected_sha256": "03ed76c6e2f79583201a9a6e2f2e7db7126c324c7186786c8552c2612bd2c187",
+    "result_sha256": "d2b1c4cdfa6fb4ec4f4f7098f8de16113064b4e0f1b190998a5c45f2daed08fc"
+  }
+}

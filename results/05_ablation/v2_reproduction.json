@@ -1,0 +1,32 @@
+[
+  {
+    "run": "real_b1_full_seed0",
+    "same_eval_numbers": true,
+    "same_epoch": true
+  },
+  {
+    "run": "real_b1_full_seed1",
+    "same_eval_numbers": true,
+    "same_epoch": true
+  },
+  {
+    "run": "real_b1_full_seed2",
+    "same_eval_numbers": true,
+    "same_epoch": true
+  },
+  {
+    "run": "synthetic_s0.2_b0.5_full_seed0",
+    "same_eval_numbers": true,
+    "same_epoch": true
+  },
+  {
+    "run": "synthetic_s0.2_b0.5_full_seed1",
+    "same_eval_numbers": true,
+    "same_epoch": true
+  },
+  {
+    "run": "synthetic_s0.2_b0.5_full_seed2",
+    "same_eval_numbers": true,
+    "same_epoch": true
+  }
+]

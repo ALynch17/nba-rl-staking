@@ -1,0 +1,34 @@
+Completed December 14, 2026. Seven variants x two settings x three seeds = 42 runs.
+The notebook was already pulled. Current git head at start is in execution_manifest.json.
+No src files changed. All six v2 reproduction cases match evaluation numbers and epoch.
+An assertion gate was added to the execution cell to stop before other variants on mismatch.
+
+Entropy is the empirical entropy of greedy action frequencies across decisions in
+selection episodes. It is not conditional stochastic-policy entropy at a state.
+Loss is recorded from the last minibatch update, not an epoch-mean or directly
+comparable objective scale across reward-scaled and unscaled variants.
+Epoch-count changes also alter the epsilon schedule clock and candidate checkpoint count.
+The gamma=0 variant is an immediate-reward diagnostic within a delayed-settlement
+environment, not an independent one-step contextual-bandit environment.
+
+Ablations do not establish that remaining gaps arise only from the task.
+No-scaling and short-budget variants have poorer real selection rewards than v2;
+synthetic gamma=1 and 50-epoch variants have higher mean selection reward than v2.
+Three seeds per setting give limited precision; retain all outcomes rather than
+presenting the ablations as proof that optimization choices cannot matter.
+
+Notebook 04 preflight passed with QUICK=False and RUN_FINAL_TEST=False.
+Then the original frozen v2 beta=1 agents, all ten seeds for each observation set,
+were assessed on 2025-26 once. Neither ablation winners nor seeds were substituted.
+Notebook 04's curve cell subsequently replayed a representative agent for plotting,
+as provided in the notebook; no retraining or repeated final-result selection occurred.
+Do not delete or rerun final_test.csv or final_test_started_once.json.
+
+Final full-state agent median bankroll: $972.83 from $1,000; 3/10 profitable;
+median maximum drawdown 21.9%, median bets 123.5.
+Per-game agent median bankroll: $381.78; 0/10 profitable;
+median maximum drawdown 76.8%, median bets 358.
+Tuned Kelly selects skip and retains $1,000. Half Kelly ends at $506.83;
+drawdown Kelly at $843.06. Full-state allocation preserves more capital than
+these active baselines in median, but does not establish profitable generalization.
+The paper draft's previous 'final test unrun' statements now need revision.

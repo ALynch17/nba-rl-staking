@@ -1,0 +1,10 @@
+{
+  "all_checks_passed": true,
+  "rows": 29,
+  "frozen_agents": 20,
+  "baselines": 9,
+  "no_retraining": true,
+  "original_v2_agents_used": true,
+  "source_unchanged": true,
+  "final_test_csv_sha256": "50c468336e48001940b9c57bdd586c4025117eb1902995506f134fb75cc5368d"
+}

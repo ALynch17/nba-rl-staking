@@ -1,0 +1,8 @@
+{
+  "runs": 42,
+  "all_history_checks_passed": true,
+  "v2_reproduction_cases": 6,
+  "v2_reproduction_passed": true,
+  "entropy_definition": "Empirical entropy of greedy action frequencies across selection decisions, not conditional stochastic policy entropy.",
+  "scope": "Finite tested ablations cannot prove that a remaining gap is intrinsic to the task."
+}

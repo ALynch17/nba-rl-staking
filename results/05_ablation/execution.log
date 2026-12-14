@@ -1,0 +1,176 @@
+..............                                                           [100%]
+14 passed in 1.11s
+
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 05_ablation.ipynb 0 START
+repo:  /Users/christophe/Documents/Columbia Classes/nba-rl-staking
+
+CELL 0 DONE 0.04 seconds
+CELL 05_ablation.ipynb 1 START
+Matplotlib is building the font cache; this may take a moment.
+
+main runs found: True | total runs here: 42
+
+CELL 1 DONE 9.12 seconds
+CELL 05_ablation.ipynb 2 START
+CELL 2 DONE 0.0 seconds
+CELL 05_ablation.ipynb 3 START
+CELL 3 DONE 0.0 seconds
+CELL 05_ablation.ipynb 4 START
+[1/42] real_b1_full_seed0_v2: selected epoch 15, select reward -0.397, entropy 0.97, skip 72% (22.1 s)
+
+[2/42] real_b1_full_seed1_v2: selected epoch 30, select reward +0.103, entropy 0.61, skip 84% (21.6 s)
+
+[3/42] real_b1_full_seed2_v2: selected epoch 26, select reward +0.042, entropy 0.42, skip 91% (21.6 s)
+
+[4/42] synthetic_s0.2_b0.5_full_seed0_v2: selected epoch 21, select reward -0.040, entropy 1.46, skip 51% (27.9 s)
+
+[5/42] synthetic_s0.2_b0.5_full_seed1_v2: selected epoch 30, select reward +0.039, entropy 1.37, skip 57% (28.5 s)
+
+V2 REPRODUCTION GATE PASSED: all six runs match evaluation numbers and selected epoch.
+
+[6/42] synthetic_s0.2_b0.5_full_seed2_v2: selected epoch 9, select reward -0.471, entropy 1.54, skip 35% (28.2 s)
+
+[7/42] real_b1_full_seed0_no_scale: selected epoch 25, select reward -1.055, entropy 1.12, skip 61% (21.6 s)
+
+[8/42] real_b1_full_seed1_no_scale: selected epoch 29, select reward -0.734, entropy 1.51, skip 42% (21.5 s)
+
+[9/42] real_b1_full_seed2_no_scale: selected epoch 23, select reward -0.930, entropy 1.31, skip 46% (21.5 s)
+
+[10/42] synthetic_s0.2_b0.5_full_seed0_no_scale: selected epoch 20, select reward -0.256, entropy 0.65, skip 8% (28.1 s)
+
+[11/42] synthetic_s0.2_b0.5_full_seed1_no_scale: selected epoch 14, select reward -0.605, entropy 0.93, skip 76% (27.3 s)
+
+[12/42] synthetic_s0.2_b0.5_full_seed2_no_scale: selected epoch 12, select reward -0.434, entropy 1.16, skip 65% (26.9 s)
+
+[13/42] real_b1_full_seed0_gamma1: selected epoch 27, select reward -0.107, entropy 0.74, skip 77% (21.4 s)
+
+[14/42] real_b1_full_seed1_gamma1: selected epoch 24, select reward +0.039, entropy 0.69, skip 80% (21.7 s)
+
+[15/42] real_b1_full_seed2_gamma1: selected epoch 10, select reward -0.043, entropy 1.45, skip 46% (21.6 s)
+
+[16/42] synthetic_s0.2_b0.5_full_seed0_gamma1: selected epoch 29, select reward +0.032, entropy 0.52, skip 88% (29.1 s)
+
+[17/42] synthetic_s0.2_b0.5_full_seed1_gamma1: selected epoch 14, select reward +0.012, entropy 0.04, skip 99% (28.9 s)
+
+[18/42] synthetic_s0.2_b0.5_full_seed2_gamma1: selected epoch 25, select reward +0.141, entropy 0.57, skip 87% (31.2 s)
+
+[19/42] real_b1_full_seed0_e10: selected epoch 10, select reward -0.715, entropy 1.17, skip 37% (7.3 s)
+
+[20/42] real_b1_full_seed1_e10: selected epoch 10, select reward -1.128, entropy 1.45, skip 55% (7.3 s)
+
+[21/42] real_b1_full_seed2_e10: selected epoch 9, select reward -0.980, entropy 1.31, skip 53% (7.2 s)
+
+[22/42] synthetic_s0.2_b0.5_full_seed0_e10: selected epoch 8, select reward +0.201, entropy 1.18, skip 63% (9.4 s)
+
+[23/42] synthetic_s0.2_b0.5_full_seed1_e10: selected epoch 9, select reward -0.291, entropy 0.98, skip 72% (10.0 s)
+
+[24/42] synthetic_s0.2_b0.5_full_seed2_e10: selected epoch 4, select reward -0.897, entropy 1.46, skip 51% (9.6 s)
+
+[25/42] real_b1_full_seed0_v1: selected epoch 7, select reward -1.087, entropy 1.62, skip 39% (7.1 s)
+
+[26/42] real_b1_full_seed1_v1: selected epoch 9, select reward -1.318, entropy 1.49, skip 42% (8.3 s)
+
+[27/42] real_b1_full_seed2_v1: selected epoch 9, select reward -0.876, entropy 1.73, skip 31% (8.2 s)
+
+[28/42] synthetic_s0.2_b0.5_full_seed0_v1: selected epoch 3, select reward -0.948, entropy 1.73, skip 22% (10.0 s)
+
+[29/42] synthetic_s0.2_b0.5_full_seed1_v1: selected epoch 2, select reward -0.986, entropy 1.64, skip 15% (9.9 s)
+
+[30/42] synthetic_s0.2_b0.5_full_seed2_v1: selected epoch 7, select reward -1.058, entropy 1.65, skip 27% (9.8 s)
+
+[31/42] real_b1_full_seed0_bandit: selected epoch 17, select reward -1.597, entropy 1.38, skip 58% (22.4 s)
+
+[32/42] real_b1_full_seed1_bandit: selected epoch 20, select reward -1.207, entropy 1.85, skip 25% (24.1 s)
+
+[33/42] real_b1_full_seed2_bandit: selected epoch 8, select reward -0.864, entropy 1.87, skip 26% (24.0 s)
+
+[34/42] synthetic_s0.2_b0.5_full_seed0_bandit: selected epoch 30, select reward -0.535, entropy 1.86, skip 25% (30.3 s)
+
+[35/42] synthetic_s0.2_b0.5_full_seed1_bandit: selected epoch 25, select reward -0.262, entropy 1.64, skip 37% (31.1 s)
+
+[36/42] synthetic_s0.2_b0.5_full_seed2_bandit: selected epoch 23, select reward -0.099, entropy 1.71, skip 41% (32.0 s)
+
+[37/42] real_b1_full_seed0_e50: selected epoch 34, select reward -0.047, entropy 0.79, skip 81% (37.9 s)
+
+[38/42] real_b1_full_seed1_e50: selected epoch 24, select reward -0.113, entropy 0.58, skip 84% (37.3 s)
+
+[39/42] real_b1_full_seed2_e50: selected epoch 20, select reward -0.058, entropy 0.88, skip 69% (38.3 s)
+
+[40/42] synthetic_s0.2_b0.5_full_seed0_e50: selected epoch 43, select reward +0.070, entropy 0.91, skip 71% (49.1 s)
+
+[41/42] synthetic_s0.2_b0.5_full_seed1_e50: selected epoch 48, select reward +0.003, entropy 1.08, skip 23% (48.2 s)
+
+[42/42] synthetic_s0.2_b0.5_full_seed2_e50: selected epoch 26, select reward -0.075, entropy 1.34, skip 48% (48.8 s)
+
+CELL 4 DONE 978.51 seconds
+CELL 05_ablation.ipynb 5 START
+real_b1_full_seed0: main +0.328775 | here +0.328775 | same epoch: True
+real_b1_full_seed1: main +0.275685 | here +0.275685 | same epoch: True
+real_b1_full_seed2: main +0.060538 | here +0.060538 | same epoch: True
+synthetic_s0.2_b0.5_full_seed0: main -0.526557 | here -0.526557 | same epoch: True
+synthetic_s0.2_b0.5_full_seed1: main -0.089900 | here -0.089900 | same epoch: True
+synthetic_s0.2_b0.5_full_seed2: main -0.178582 | here -0.178582 | same epoch: True
+
+CELL 5 DONE 0.01 seconds
+CELL 05_ablation.ipynb 6 START
+CELL 6 DONE 0.02 seconds
+CELL 05_ablation.ipynb 7 START
+saved to /Users/christophe/Documents/Columbia Classes/nba-rl-staking/results/05_ablation
+
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_38297/943632194.py:28: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 7 DONE 0.65 seconds
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 04_final_and_figures.ipynb 0 START
+repo:  /Users/christophe/Documents/Columbia Classes/nba-rl-staking
+
+CELL 0 DONE 0.01 seconds
+CELL 04_final_and_figures.ipynb 1 START
+CELL 1 DONE 0.01 seconds
+CELL 04_final_and_figures.ipynb 2 START
+CELL 2 DONE 0.47 seconds
+CELL 04_final_and_figures.ipynb 3 START
+20 frozen agents; tuned Kelly fraction at beta=1: 0
+
+CELL 3 DONE 0.14 seconds
+CELL 04_final_and_figures.ipynb 4 START
+Final test NOT run 
+
+CELL 4 DONE 0.0 seconds
+CELL 04_final_and_figures.ipynb 5 START
+CELL 5 DONE 0.0 seconds
+CELL 04_final_and_figures.ipynb 6 START
+CELL 6 DONE 0.0 seconds
+CELL 04_final_and_figures.ipynb 7 START
+copied 8 files to /Users/christophe/Documents/Columbia Classes/nba-rl-staking/report/figures: ['exp1_frontier', 'exp1_learning_curves', 'exp2_advantage_vs_sigma', 'exp3_lambda_vs_drawdown']
+
+CELL 7 DONE 0.01 seconds
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 04_final_and_figures.ipynb 0 START
+repo:  /Users/christophe/Documents/Columbia Classes/nba-rl-staking
+
+CELL 0 DONE 0.01 seconds
+CELL 04_final_and_figures.ipynb 1 START
+CELL 1 DONE 0.0 seconds
+CELL 04_final_and_figures.ipynb 2 START
+CELL 2 DONE 0.29 seconds
+CELL 04_final_and_figures.ipynb 3 START
+20 frozen agents; tuned Kelly fraction at beta=1: 0
+
+CELL 3 DONE 0.14 seconds
+CELL 04_final_and_figures.ipynb 4 START
+CELL 4 DONE 1.62 seconds
+CELL 04_final_and_figures.ipynb 5 START
+CELL 5 DONE 0.01 seconds
+CELL 04_final_and_figures.ipynb 6 START
+/var/folders/0d/6x6d_cms2rg33c69h2qrh2km0000gn/T/ipykernel_46602/4090511741.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+CELL 6 DONE 0.22 seconds
+CELL 04_final_and_figures.ipynb 7 START
+copied 10 files to /Users/christophe/Documents/Columbia Classes/nba-rl-staking/report/figures: ['exp1_frontier', 'exp1_learning_curves', 'exp2_advantage_vs_sigma', 'exp3_lambda_vs_drawdown', 'final_equity_curves']
+
+CELL 7 DONE 0.01 seconds
+ABLATION_AND_ONE_TIME_FINAL_TEST_COMPLETE
